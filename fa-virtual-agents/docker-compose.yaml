@@ -1,0 +1,19 @@
+services:
+ fa-sensor-agent:
+    image: fa-sensor-agent:latest
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--accept-external-commands"
+      - "--has-relay"
+      - "--gps-lat=40.18"
+      - "--gps-lon=44.51"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"

@@ -1,0 +1,13 @@
+
+UPTIME SUMMARY
+==============
+
+Meteorological Station:
+  - Uptime: 97.81%
+  - Total outages: 22
+  - Total downtime: 3 days 18:32:03.916161019
+
+Soil Sensors:
+  - Uptime: 86.66%
+  - Total outages: 44
+  - Total downtime: 10 days 10:06:17

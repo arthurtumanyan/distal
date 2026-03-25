@@ -1,0 +1,1285 @@
+{
+  "irrigation": [
+    {
+      "id": "IRR-000",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        2
+      ],
+      "start_time": "2025-08-20 18:09:00+00:00",
+      "duration_min": 47,
+      "magnitude": 5.66
+    },
+    {
+      "id": "IRR-001",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        3
+      ],
+      "start_time": "2025-09-13 12:09:00+00:00",
+      "duration_min": 25,
+      "magnitude": 7.25
+    },
+    {
+      "id": "IRR-002",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1,
+        3
+      ],
+      "start_time": "2025-09-23 07:09:00+00:00",
+      "duration_min": 48,
+      "magnitude": 6.18
+    },
+    {
+      "id": "IRR-003",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        3
+      ],
+      "start_time": "2025-08-23 01:09:00+00:00",
+      "duration_min": 36,
+      "magnitude": 6.67
+    },
+    {
+      "id": "IRR-004",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        1
+      ],
+      "start_time": "2025-08-11 14:09:00+00:00",
+      "duration_min": 54,
+      "magnitude": 5.18
+    },
+    {
+      "id": "IRR-005",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1,
+        3
+      ],
+      "start_time": "2025-08-30 23:09:00+00:00",
+      "duration_min": 30,
+      "magnitude": 4.39
+    },
+    {
+      "id": "IRR-006",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        0
+      ],
+      "start_time": "2025-08-22 12:39:00+00:00",
+      "duration_min": 61,
+      "magnitude": 6.05
+    },
+    {
+      "id": "IRR-007",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-10-05 21:39:00+00:00",
+      "duration_min": 56,
+      "magnitude": 7.25
+    },
+    {
+      "id": "IRR-008",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        4
+      ],
+      "start_time": "2025-07-23 22:39:00+00:00",
+      "duration_min": 38,
+      "magnitude": 4.77
+    },
+    {
+      "id": "IRR-009",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        0
+      ],
+      "start_time": "2025-07-26 08:09:00+00:00",
+      "duration_min": 63,
+      "magnitude": 6.51
+    },
+    {
+      "id": "IRR-010",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-07-28 15:09:00+00:00",
+      "duration_min": 58,
+      "magnitude": 7.74
+    },
+    {
+      "id": "IRR-011",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-08-12 05:09:00+00:00",
+      "duration_min": 71,
+      "magnitude": 5.03
+    },
+    {
+      "id": "IRR-012",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        4
+      ],
+      "start_time": "2025-08-23 11:09:00+00:00",
+      "duration_min": 66,
+      "magnitude": 6.56
+    },
+    {
+      "id": "IRR-013",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2
+      ],
+      "start_time": "2025-08-02 12:39:00+00:00",
+      "duration_min": 43,
+      "magnitude": 4.11
+    },
+    {
+      "id": "IRR-014",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        2
+      ],
+      "start_time": "2025-07-31 13:09:00+00:00",
+      "duration_min": 67,
+      "magnitude": 5.91
+    },
+    {
+      "id": "IRR-015",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        3
+      ],
+      "start_time": "2025-08-15 15:39:00+00:00",
+      "duration_min": 52,
+      "magnitude": 7.98
+    },
+    {
+      "id": "IRR-016",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0
+      ],
+      "start_time": "2025-08-09 17:09:00+00:00",
+      "duration_min": 42,
+      "magnitude": 4.53
+    },
+    {
+      "id": "IRR-017",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4
+      ],
+      "start_time": "2025-09-15 06:39:00+00:00",
+      "duration_min": 71,
+      "magnitude": 3.96
+    },
+    {
+      "id": "IRR-018",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-08-25 10:39:00+00:00",
+      "duration_min": 73,
+      "magnitude": 6.45
+    },
+    {
+      "id": "IRR-019",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        1
+      ],
+      "start_time": "2025-08-19 22:09:00+00:00",
+      "duration_min": 72,
+      "magnitude": 5.42
+    },
+    {
+      "id": "IRR-020",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2
+      ],
+      "start_time": "2025-10-02 01:09:00+00:00",
+      "duration_min": 43,
+      "magnitude": 4.14
+    },
+    {
+      "id": "IRR-021",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2
+      ],
+      "start_time": "2025-09-09 03:09:00+00:00",
+      "duration_min": 25,
+      "magnitude": 6.54
+    },
+    {
+      "id": "IRR-022",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1,
+        3
+      ],
+      "start_time": "2025-09-07 23:39:00+00:00",
+      "duration_min": 27,
+      "magnitude": 7.87
+    },
+    {
+      "id": "IRR-023",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3,
+        4
+      ],
+      "start_time": "2025-08-28 01:09:00+00:00",
+      "duration_min": 31,
+      "magnitude": 7.36
+    },
+    {
+      "id": "IRR-024",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2
+      ],
+      "start_time": "2025-09-22 16:09:00+00:00",
+      "duration_min": 53,
+      "magnitude": 4.7
+    },
+    {
+      "id": "IRR-025",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-08-18 03:39:00+00:00",
+      "duration_min": 55,
+      "magnitude": 3.57
+    },
+    {
+      "id": "IRR-026",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-09-09 05:39:00+00:00",
+      "duration_min": 56,
+      "magnitude": 3.37
+    },
+    {
+      "id": "IRR-027",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        1
+      ],
+      "start_time": "2025-10-07 23:39:00+00:00",
+      "duration_min": 34,
+      "magnitude": 7.06
+    },
+    {
+      "id": "IRR-028",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        1
+      ],
+      "start_time": "2025-08-31 04:09:00+00:00",
+      "duration_min": 32,
+      "magnitude": 5.79
+    },
+    {
+      "id": "IRR-029",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3,
+        2
+      ],
+      "start_time": "2025-10-03 02:09:00+00:00",
+      "duration_min": 74,
+      "magnitude": 5.61
+    },
+    {
+      "id": "IRR-030",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        0
+      ],
+      "start_time": "2025-09-01 20:09:00+00:00",
+      "duration_min": 62,
+      "magnitude": 7.95
+    },
+    {
+      "id": "IRR-031",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-09-07 21:09:00+00:00",
+      "duration_min": 64,
+      "magnitude": 7.8
+    },
+    {
+      "id": "IRR-032",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-10-01 20:09:00+00:00",
+      "duration_min": 65,
+      "magnitude": 4.06
+    },
+    {
+      "id": "IRR-033",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-09-26 02:39:00+00:00",
+      "duration_min": 40,
+      "magnitude": 3.87
+    },
+    {
+      "id": "IRR-034",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        0
+      ],
+      "start_time": "2025-09-16 12:39:00+00:00",
+      "duration_min": 25,
+      "magnitude": 5.04
+    },
+    {
+      "id": "IRR-035",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3,
+        0
+      ],
+      "start_time": "2025-07-23 12:39:00+00:00",
+      "duration_min": 39,
+      "magnitude": 4.44
+    },
+    {
+      "id": "IRR-036",
+      "event_type": "irrigation",
+      "zone_ids": [
+        4,
+        1
+      ],
+      "start_time": "2025-07-26 15:39:00+00:00",
+      "duration_min": 68,
+      "magnitude": 4.17
+    },
+    {
+      "id": "IRR-037",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1
+      ],
+      "start_time": "2025-09-10 16:39:00+00:00",
+      "duration_min": 52,
+      "magnitude": 3.57
+    },
+    {
+      "id": "IRR-038",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0
+      ],
+      "start_time": "2025-07-24 03:39:00+00:00",
+      "duration_min": 42,
+      "magnitude": 7.13
+    },
+    {
+      "id": "IRR-039",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3,
+        0
+      ],
+      "start_time": "2025-09-13 02:09:00+00:00",
+      "duration_min": 35,
+      "magnitude": 6.96
+    },
+    {
+      "id": "IRR-040",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        3
+      ],
+      "start_time": "2025-09-28 09:39:00+00:00",
+      "duration_min": 54,
+      "magnitude": 6.44
+    },
+    {
+      "id": "IRR-041",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-08-23 23:39:00+00:00",
+      "duration_min": 53,
+      "magnitude": 3.4
+    },
+    {
+      "id": "IRR-042",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        4
+      ],
+      "start_time": "2025-09-11 20:09:00+00:00",
+      "duration_min": 72,
+      "magnitude": 4.61
+    },
+    {
+      "id": "IRR-043",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2
+      ],
+      "start_time": "2025-07-29 06:09:00+00:00",
+      "duration_min": 39,
+      "magnitude": 7.81
+    },
+    {
+      "id": "IRR-044",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-09-01 07:39:00+00:00",
+      "duration_min": 61,
+      "magnitude": 3.2
+    },
+    {
+      "id": "IRR-045",
+      "event_type": "irrigation",
+      "zone_ids": [
+        1,
+        3
+      ],
+      "start_time": "2025-10-01 07:39:00+00:00",
+      "duration_min": 58,
+      "magnitude": 6.26
+    },
+    {
+      "id": "IRR-046",
+      "event_type": "irrigation",
+      "zone_ids": [
+        3
+      ],
+      "start_time": "2025-08-02 02:39:00+00:00",
+      "duration_min": 65,
+      "magnitude": 7.07
+    },
+    {
+      "id": "IRR-047",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        1
+      ],
+      "start_time": "2025-09-26 20:09:00+00:00",
+      "duration_min": 47,
+      "magnitude": 5.04
+    },
+    {
+      "id": "IRR-048",
+      "event_type": "irrigation",
+      "zone_ids": [
+        2,
+        3
+      ],
+      "start_time": "2025-09-23 14:39:00+00:00",
+      "duration_min": 46,
+      "magnitude": 5.06
+    },
+    {
+      "id": "IRR-049",
+      "event_type": "irrigation",
+      "zone_ids": [
+        0,
+        2
+      ],
+      "start_time": "2025-09-30 19:09:00+00:00",
+      "duration_min": 73,
+      "magnitude": 5.75
+    }
+  ],
+  "rainfall": [
+    {
+      "id": "RAIN-000",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-30 01:39:00+00:00",
+      "duration_min": 46,
+      "magnitude": 3.63,
+      "rain_mm": 11.7
+    },
+    {
+      "id": "RAIN-001",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-28 18:39:00+00:00",
+      "duration_min": 55,
+      "magnitude": 5.53,
+      "rain_mm": 10.25
+    },
+    {
+      "id": "RAIN-002",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-15 05:39:00+00:00",
+      "duration_min": 30,
+      "magnitude": 4.8,
+      "rain_mm": 7.43
+    },
+    {
+      "id": "RAIN-003",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-22 19:09:00+00:00",
+      "duration_min": 56,
+      "magnitude": 2.69,
+      "rain_mm": 7.18
+    },
+    {
+      "id": "RAIN-004",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-10-07 11:09:00+00:00",
+      "duration_min": 69,
+      "magnitude": 5.15,
+      "rain_mm": 8.25
+    },
+    {
+      "id": "RAIN-005",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-30 07:09:00+00:00",
+      "duration_min": 78,
+      "magnitude": 2.68,
+      "rain_mm": 4.67
+    },
+    {
+      "id": "RAIN-006",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-12 10:09:00+00:00",
+      "duration_min": 38,
+      "magnitude": 5.75,
+      "rain_mm": 6.38
+    },
+    {
+      "id": "RAIN-007",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-18 04:39:00+00:00",
+      "duration_min": 74,
+      "magnitude": 4.2,
+      "rain_mm": 2.29
+    },
+    {
+      "id": "RAIN-008",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-30 00:39:00+00:00",
+      "duration_min": 70,
+      "magnitude": 4.63,
+      "rain_mm": 4.39
+    },
+    {
+      "id": "RAIN-009",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-03 19:39:00+00:00",
+      "duration_min": 40,
+      "magnitude": 3.59,
+      "rain_mm": 2.14
+    },
+    {
+      "id": "RAIN-010",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-27 22:39:00+00:00",
+      "duration_min": 56,
+      "magnitude": 2.83,
+      "rain_mm": 11.92
+    },
+    {
+      "id": "RAIN-011",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-11 12:39:00+00:00",
+      "duration_min": 88,
+      "magnitude": 2.9,
+      "rain_mm": 11.47
+    },
+    {
+      "id": "RAIN-012",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-23 22:09:00+00:00",
+      "duration_min": 71,
+      "magnitude": 5.41,
+      "rain_mm": 6.98
+    },
+    {
+      "id": "RAIN-013",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-18 23:39:00+00:00",
+      "duration_min": 75,
+      "magnitude": 3.52,
+      "rain_mm": 9.05
+    },
+    {
+      "id": "RAIN-014",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-02 21:09:00+00:00",
+      "duration_min": 56,
+      "magnitude": 5.42,
+      "rain_mm": 11.8
+    },
+    {
+      "id": "RAIN-015",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-26 23:09:00+00:00",
+      "duration_min": 45,
+      "magnitude": 4.1,
+      "rain_mm": 3.45
+    },
+    {
+      "id": "RAIN-016",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-20 21:39:00+00:00",
+      "duration_min": 42,
+      "magnitude": 5.73,
+      "rain_mm": 7.08
+    },
+    {
+      "id": "RAIN-017",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-04 05:39:00+00:00",
+      "duration_min": 86,
+      "magnitude": 2.98,
+      "rain_mm": 2.7
+    },
+    {
+      "id": "RAIN-018",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-23 10:09:00+00:00",
+      "duration_min": 79,
+      "magnitude": 5.27,
+      "rain_mm": 6.15
+    },
+    {
+      "id": "RAIN-019",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-21 20:09:00+00:00",
+      "duration_min": 89,
+      "magnitude": 5.26,
+      "rain_mm": 4.67
+    },
+    {
+      "id": "RAIN-020",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-23 13:39:00+00:00",
+      "duration_min": 30,
+      "magnitude": 3.49,
+      "rain_mm": 4.99
+    },
+    {
+      "id": "RAIN-021",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-02 03:39:00+00:00",
+      "duration_min": 67,
+      "magnitude": 4.53,
+      "rain_mm": 8.6
+    },
+    {
+      "id": "RAIN-022",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-31 18:09:00+00:00",
+      "duration_min": 85,
+      "magnitude": 3.02,
+      "rain_mm": 7.39
+    },
+    {
+      "id": "RAIN-023",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-26 16:39:00+00:00",
+      "duration_min": 52,
+      "magnitude": 3.66,
+      "rain_mm": 9.63
+    },
+    {
+      "id": "RAIN-024",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-12 06:09:00+00:00",
+      "duration_min": 54,
+      "magnitude": 4.09,
+      "rain_mm": 5.22
+    },
+    {
+      "id": "RAIN-025",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-05 23:09:00+00:00",
+      "duration_min": 42,
+      "magnitude": 5.93,
+      "rain_mm": 4.39
+    },
+    {
+      "id": "RAIN-026",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-19 00:39:00+00:00",
+      "duration_min": 54,
+      "magnitude": 3.32,
+      "rain_mm": 9.76
+    },
+    {
+      "id": "RAIN-027",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-01 17:39:00+00:00",
+      "duration_min": 32,
+      "magnitude": 3.61,
+      "rain_mm": 6.73
+    },
+    {
+      "id": "RAIN-028",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-07 05:09:00+00:00",
+      "duration_min": 88,
+      "magnitude": 5.34,
+      "rain_mm": 5.86
+    },
+    {
+      "id": "RAIN-029",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-29 18:09:00+00:00",
+      "duration_min": 72,
+      "magnitude": 5.27,
+      "rain_mm": 8.52
+    },
+    {
+      "id": "RAIN-030",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-24 08:09:00+00:00",
+      "duration_min": 39,
+      "magnitude": 4.23,
+      "rain_mm": 2.37
+    },
+    {
+      "id": "RAIN-031",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-25 15:39:00+00:00",
+      "duration_min": 62,
+      "magnitude": 5.88,
+      "rain_mm": 5.32
+    },
+    {
+      "id": "RAIN-032",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-13 23:39:00+00:00",
+      "duration_min": 36,
+      "magnitude": 5.56,
+      "rain_mm": 6.4
+    },
+    {
+      "id": "RAIN-033",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-08 19:39:00+00:00",
+      "duration_min": 63,
+      "magnitude": 5.69,
+      "rain_mm": 2.15
+    },
+    {
+      "id": "RAIN-034",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-25 09:09:00+00:00",
+      "duration_min": 39,
+      "magnitude": 3.93,
+      "rain_mm": 8.55
+    },
+    {
+      "id": "RAIN-035",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-29 04:39:00+00:00",
+      "duration_min": 39,
+      "magnitude": 2.76,
+      "rain_mm": 9.82
+    },
+    {
+      "id": "RAIN-036",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-05 01:39:00+00:00",
+      "duration_min": 46,
+      "magnitude": 3.68,
+      "rain_mm": 8.93
+    },
+    {
+      "id": "RAIN-037",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-04 12:09:00+00:00",
+      "duration_min": 71,
+      "magnitude": 2.78,
+      "rain_mm": 5.29
+    },
+    {
+      "id": "RAIN-038",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-23 17:09:00+00:00",
+      "duration_min": 73,
+      "magnitude": 5.51,
+      "rain_mm": 5.8
+    },
+    {
+      "id": "RAIN-039",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-20 04:09:00+00:00",
+      "duration_min": 50,
+      "magnitude": 4.69,
+      "rain_mm": 10.87
+    },
+    {
+      "id": "RAIN-040",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-10-03 19:39:00+00:00",
+      "duration_min": 61,
+      "magnitude": 5.55,
+      "rain_mm": 2.36
+    },
+    {
+      "id": "RAIN-041",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-30 08:09:00+00:00",
+      "duration_min": 34,
+      "magnitude": 3.32,
+      "rain_mm": 8.84
+    },
+    {
+      "id": "RAIN-042",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-03 13:39:00+00:00",
+      "duration_min": 48,
+      "magnitude": 5.99,
+      "rain_mm": 9.47
+    },
+    {
+      "id": "RAIN-043",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-10 08:09:00+00:00",
+      "duration_min": 57,
+      "magnitude": 5.92,
+      "rain_mm": 9.6
+    },
+    {
+      "id": "RAIN-044",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-07-26 18:09:00+00:00",
+      "duration_min": 75,
+      "magnitude": 5.55,
+      "rain_mm": 6.44
+    },
+    {
+      "id": "RAIN-045",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-10-06 12:39:00+00:00",
+      "duration_min": 74,
+      "magnitude": 3.55,
+      "rain_mm": 2.29
+    },
+    {
+      "id": "RAIN-046",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-16 02:39:00+00:00",
+      "duration_min": 50,
+      "magnitude": 5.29,
+      "rain_mm": 4.93
+    },
+    {
+      "id": "RAIN-047",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-24 15:39:00+00:00",
+      "duration_min": 53,
+      "magnitude": 4.01,
+      "rain_mm": 4.44
+    },
+    {
+      "id": "RAIN-048",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-08-22 07:39:00+00:00",
+      "duration_min": 56,
+      "magnitude": 4.48,
+      "rain_mm": 9.93
+    },
+    {
+      "id": "RAIN-049",
+      "event_type": "rainfall",
+      "zone_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start_time": "2025-09-10 06:39:00+00:00",
+      "duration_min": 40,
+      "magnitude": 3.11,
+      "rain_mm": 8.09
+    }
+  ]
+}

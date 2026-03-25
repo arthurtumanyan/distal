@@ -1,0 +1,48 @@
+services:
+  # Dummy service that just builds the sensor agent image and exits.
+  fa-sensor-agent-base:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fa-sensor-agent:latest
+    entrypoint: ["/bin/sh", "-c", "exit 0"]
+    restart: "no"
+
+  fa-agent-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile.runner
+    container_name: fa-agent-runner
+    network_mode: "host"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - fa-sensor-agent-base
+    restart: unless-stopped
+    command:
+      - "--mode"
+      - "manager"
+      - "--count"
+      - "10"
+      - "--image"
+      - "fa-sensor-agent:latest"
+      - "--mqtt-uri"
+      - "mqtt://10.20.30.2:1883"
+      - "--sensor-topic"
+      - "/sensors/data"
+      - "--event-prefix"
+      - "/sensors/events"
+      - "--spacing-m"
+      - "10"
+      - "--base-lat"
+      - "40.18"
+      - "--base-lon"
+      - "44.51"
+      - "--base-alt"
+      - "1050"
+      - "--interval"
+      - "30"
+      - "--failure-rate"
+      - "0.05"
+      - "--log-level"
+      - "INFO"

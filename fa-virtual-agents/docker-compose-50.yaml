@@ -1,0 +1,1159 @@
+services:
+  # Build the sensor agent image once.
+  fa-sensor-agent-builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fa-sensor-agent:latest
+    entrypoint: ["/bin/sh", "-c", "exit 0"]
+    restart: "no"
+
+  fa-sensor-agent-0:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-0
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:00"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38742900"
+      - "--gps-lon=44.41227900"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-1:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-1
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:01"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38734642"
+      - "--gps-lon=44.41236997"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-2:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-2
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:02"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38726384"
+      - "--gps-lon=44.41246094"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-3:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-3
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:03"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38718127"
+      - "--gps-lon=44.41255191"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-4:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-4
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:04"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38709869"
+      - "--gps-lon=44.41264289"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-5:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-5
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:05"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38701611"
+      - "--gps-lon=44.41273386"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-6:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-6
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:06"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38693353"
+      - "--gps-lon=44.41282483"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-7:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-7
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:07"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38685095"
+      - "--gps-lon=44.41291580"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-8:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-8
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:08"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38676838"
+      - "--gps-lon=44.41300677"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-9:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-9
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:09"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38668580"
+      - "--gps-lon=44.41309774"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-10:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-10
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0A"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38744632"
+      - "--gps-lon=44.41230610"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-11:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-11
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0B"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38736374"
+      - "--gps-lon=44.41239708"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-12:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-12
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0C"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38728117"
+      - "--gps-lon=44.41248805"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-13:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-13
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0D"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38719859"
+      - "--gps-lon=44.41257902"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-14:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-14
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0E"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38711601"
+      - "--gps-lon=44.41266999"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-15:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-15
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:0F"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38703343"
+      - "--gps-lon=44.41276096"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-16:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-16
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:10"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38695086"
+      - "--gps-lon=44.41285193"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-17:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-17
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:11"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38686828"
+      - "--gps-lon=44.41294290"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-18:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-18
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:12"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38678570"
+      - "--gps-lon=44.41303387"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-19:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-19
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:13"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38670312"
+      - "--gps-lon=44.41312485"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-20:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-20
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:14"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38746365"
+      - "--gps-lon=44.41233321"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-21:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-21
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:15"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38738107"
+      - "--gps-lon=44.41242418"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-22:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-22
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:16"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38729849"
+      - "--gps-lon=44.41251515"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-23:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-23
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:17"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38721591"
+      - "--gps-lon=44.41260612"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-24:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-24
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:18"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38713333"
+      - "--gps-lon=44.41269709"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-25:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-25
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:19"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38705076"
+      - "--gps-lon=44.41278806"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-26:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-26
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1A"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38696818"
+      - "--gps-lon=44.41287904"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-27:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-27
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1B"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38688560"
+      - "--gps-lon=44.41297001"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-28:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-28
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1C"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38680302"
+      - "--gps-lon=44.41306098"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-29:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-29
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1D"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38672044"
+      - "--gps-lon=44.41315195"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-30:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-30
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1E"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38748097"
+      - "--gps-lon=44.41236031"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-31:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-31
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:1F"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38739839"
+      - "--gps-lon=44.41245128"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-32:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-32
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:20"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38731581"
+      - "--gps-lon=44.41254225"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-33:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-33
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:21"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38723323"
+      - "--gps-lon=44.41263323"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-34:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-34
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:22"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38715066"
+      - "--gps-lon=44.41272420"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-35:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-35
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:23"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38706808"
+      - "--gps-lon=44.41281517"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-36:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-36
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:24"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38698550"
+      - "--gps-lon=44.41290614"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-37:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-37
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:25"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38690292"
+      - "--gps-lon=44.41299711"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-38:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-38
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:26"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38682034"
+      - "--gps-lon=44.41308808"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-39:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-39
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:27"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38673777"
+      - "--gps-lon=44.41317905"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-40:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-40
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:28"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38749829"
+      - "--gps-lon=44.41238742"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-41:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-41
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:29"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38741571"
+      - "--gps-lon=44.41247839"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-42:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-42
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2A"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38733314"
+      - "--gps-lon=44.41256936"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-43:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-43
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2B"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38725056"
+      - "--gps-lon=44.41266033"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-44:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-44
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2C"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38716798"
+      - "--gps-lon=44.41275130"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-45:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-45
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2D"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38708540"
+      - "--gps-lon=44.41284227"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-46:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-46
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2E"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38700282"
+      - "--gps-lon=44.41293324"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-47:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-47
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:2F"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38692025"
+      - "--gps-lon=44.41302421"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-48:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-48
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:30"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38683767"
+      - "--gps-lon=44.41311519"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
+
+  fa-sensor-agent-49:
+    image: fa-sensor-agent:latest
+    container_name: fa-sensor-agent-49
+    depends_on:
+      - fa-sensor-agent-builder
+    network_mode: "host"
+    restart: unless-stopped
+    command:
+      - "--mac=02:FA:00:00:00:31"
+      - "--mqtt-uri=mqtt://10.20.30.2:1883"
+      - "--sensor-data-topic=/sensors/data"
+      - "--event-topic-prefix=/sensors/events"
+      - "--has-gps"
+      - "--gps-lat=40.38675509"
+      - "--gps-lon=44.41320616"
+      - "--gps-alt=1050"
+      - "--has-battery-meter"
+      - "--has-relay"
+      - "--accept-external-commands"
+      - "--publish-interval=30"
+      - "--failure-rate=0.05"
+      - "--log-level=INFO"
