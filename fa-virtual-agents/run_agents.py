@@ -131,7 +131,7 @@ def run_container(
         "--has-battery-meter",
         "--has-relay",
         "--accept-external-commands",
-        f"--interval={interval}",
+        f"--publish-interval={interval}",
         f"--failure-rate={failure_rate}",
         f"--log-level={log_level}",
     ]
