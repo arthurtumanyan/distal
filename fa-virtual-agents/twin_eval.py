@@ -11,6 +11,7 @@ Steps:
   6. Report TP / FP / FN → Precision / Recall / F1 / Uncertain-rate
 """
 
+import argparse
 import random
 import json
 from pathlib import Path
@@ -28,16 +29,25 @@ np.random.seed(SEED)
 
 ROOT = Path(__file__).parent
 
+parser = argparse.ArgumentParser(description="Twin ensemble evaluation of the irrigation/rainfall event classifier.")
+parser.add_argument("--soil", type=Path, default=ROOT / "final_dataset_soil.csv",
+                    help="soil dataset CSV (default: %(default)s)")
+parser.add_argument("--meteo", type=Path, default=ROOT.parent / "final_dataset_meteo.csv",
+                    help="meteo dataset CSV (default: %(default)s)")
+parser.add_argument("--out-dir", type=Path, default=ROOT,
+                    help="directory for the result JSON files (default: %(default)s)")
+args = parser.parse_args()
+
 # ─────────────────────────────────────────────
 # 1. Load raw datasets
 # ─────────────────────────────────────────────
 print("Loading soil dataset …")
-soil_raw = pd.read_csv(ROOT / "final_dataset_soil.csv", parse_dates=["timestamp"])
+soil_raw = pd.read_csv(args.soil, parse_dates=["timestamp"])
 soil_raw = soil_raw.sort_values("timestamp").reset_index(drop=True)
 soil_raw = soil_raw.rename(columns={"timestamp": "time"})
 
 print("Loading meteo dataset …")
-meteo_raw = pd.read_csv(ROOT.parent / "final_dataset_meteo.csv", parse_dates=["timestamp"])
+meteo_raw = pd.read_csv(args.meteo, parse_dates=["timestamp"])
 meteo_raw = meteo_raw.sort_values("timestamp").reset_index(drop=True)
 meteo_raw = meteo_raw.rename(columns={"timestamp": "time"})
 
@@ -476,7 +486,7 @@ print("=" * 60)
 # ─────────────────────────────────────────────
 # 7. Persist results
 # ─────────────────────────────────────────────
-out_path = ROOT / "twin_eval_results.json"
+out_path = args.out_dir / "twin_eval_results.json"
 with open(out_path, "w") as f:
     # Serialise Timestamps
     def default_serial(obj):
@@ -496,7 +506,7 @@ gt_log = {
         {**g, "start_time": str(g["start_time"])} for g in rain_ground_truth
     ],
 }
-gt_path = ROOT / "twin_ground_truth.json"
+gt_path = args.out_dir / "twin_ground_truth.json"
 with open(gt_path, "w") as f:
     json.dump(gt_log, f, indent=2)
 print(f"Ground truth log written to {gt_path}")
@@ -508,7 +518,7 @@ det_log = [
      for k, v in d.items()}
     for d in ClassifiedEvents
 ]
-det_path = ROOT / "twin_classifier_events.json"
+det_path = args.out_dir / "twin_classifier_events.json"
 with open(det_path, "w") as f:
     json.dump(det_log, f, indent=2)
 print(f"Classifier events written to {det_path}")
