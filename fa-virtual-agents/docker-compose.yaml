@@ -14,6 +14,6 @@ services:
       - "--gps-lon=44.51"
       - "--gps-alt=1050"
       - "--has-battery-meter"
-      - "--interval=30"
+      - "--publish-interval=30"
       - "--failure-rate=0.05"
       - "--log-level=INFO"
