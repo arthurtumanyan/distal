@@ -39,15 +39,20 @@ def create_timeline(data, outages, title, filename, color_uptime='#3498db', colo
     # Create base timeline (uptime = 1, shown as horizontal line)
     ax_timeline.axhline(y=1, color=color_uptime, linewidth=12, label='Uptime', alpha=0.8)
     
+    # The x axis shows one extra day on each side; axhspan's xmin/xmax are
+    # fractions of that whole axis, not of the data range.
+    x_left = start_time - pd.Timedelta(days=1)
+    x_right = end_time + pd.Timedelta(days=1)
+
     # Mark outage periods as red segments
     for idx, outage in outages.iterrows():
-        ax_timeline.axhspan(0.92, 1.08, 
-                   xmin=(outage['outage_start'] - start_time).total_seconds() / (end_time - start_time).total_seconds(),
-                   xmax=(outage['outage_end'] - start_time).total_seconds() / (end_time - start_time).total_seconds(),
+        ax_timeline.axhspan(0.92, 1.08,
+                   xmin=(outage['outage_start'] - x_left).total_seconds() / (x_right - x_left).total_seconds(),
+                   xmax=(outage['outage_end'] - x_left).total_seconds() / (x_right - x_left).total_seconds(),
                    color=color_outage, alpha=0.9, zorder=10)
-    
+
     # Formatting timeline
-    ax_timeline.set_xlim(start_time - pd.Timedelta(days=1), end_time + pd.Timedelta(days=1))
+    ax_timeline.set_xlim(x_left, x_right)
     ax_timeline.set_ylim(0.85, 1.15)
     ax_timeline.set_ylabel('')
     ax_timeline.set_yticks([])
