@@ -575,7 +575,16 @@ class MQTTClient:
             try:
                 self.client.connect(self.broker_host, self.broker_port, keepalive=self.cfg.keepalive)
                 logging.info("TCP connection established to %s:%s", self.broker_host, self.broker_port)
-                return
+                # connect() only sends CONNECT. is_connected() turns true once the
+                # CONNACK has been read, and on_connect (which subscribes to the
+                # events topic) runs from the network loop, so drive it until then.
+                deadline = time.monotonic() + self.cfg.keepalive
+                while not self.client.is_connected() and time.monotonic() < deadline:
+                    if self.client.loop(timeout=0.5) != mqtt.MQTT_ERR_SUCCESS:
+                        break
+                if self.client.is_connected():
+                    return
+                raise ConnectionError("broker did not accept the MQTT connection")
             except Exception as e:
                 logging.error(
                     "MQTT connection to %s:%s failed: %s. Retrying in 5s...",
