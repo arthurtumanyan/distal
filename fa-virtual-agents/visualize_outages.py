@@ -16,7 +16,7 @@ soil_df = pd.read_csv('soil_outages.csv', parse_dates=['outage_start', 'outage_e
 fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(14, 10))
 
 # Plot 1: Outage duration over time - Meteo
-ax1.barh(range(len(meteo_df)), meteo_df['duration_hours'], 
+ax1.barh(range(len(meteo_df)), meteo_df['duration_hours'] / 24,  # date axis unit is days
          left=meteo_df['outage_start'],
          color='#ff6b6b', alpha=0.7, edgecolor='darkred', linewidth=1.5)
 ax1.set_xlabel('Date', fontsize=12)
@@ -34,7 +34,7 @@ ax1.text(0.02, 0.95, f'Total: 22 outages\nMax: {meteo_df["duration_hours"].max()
          bbox=dict(boxstyle='round', facecolor='wheat', alpha=0.5))
 
 # Plot 2: Outage duration over time - Soil
-ax2.barh(range(len(soil_df)), soil_df['duration_hours'],
+ax2.barh(range(len(soil_df)), soil_df['duration_hours'] / 24,  # date axis unit is days
          left=soil_df['outage_start'],
          color='#4ecdc4', alpha=0.7, edgecolor='darkblue', linewidth=1.5)
 ax2.set_xlabel('Date', fontsize=12)
